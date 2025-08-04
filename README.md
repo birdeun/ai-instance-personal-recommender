@@ -29,10 +29,15 @@ OpenAI GPT와 XGBoost 예측 모델을 활용해 최적의 클라우드 VM 인�
 ## 🗂️ 폴더 구조
 
 ├── ui_api.py # Gradio UI 및 챗봇 동작
+
 ├── recommender_api_intent.py # 피크 예측, 가중치 추출, 추천 로직
+
 ├── instances.py # AWS, GCP, Azure VM 인스턴스 목록
+
 ├── 3m.json # 리소스 사용 로그 샘플
+
 ├── models/ # 학습된 XGBoost 모델 (.pkl)
+
 └── README.md # 프로젝트 설명
 
 ---

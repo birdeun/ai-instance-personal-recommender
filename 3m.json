@@ -1,0 +1,254 @@
+[
+  {
+    "timestamp": "2025-06-30 00:18:25",
+    "CPU Usage (%)": 1.05,
+    "Memory Usage (%)": 21.65,
+    "Disk I/O (MB/s)": 0.04,
+    "Network Traffic (MB/s)": 0.04
+  },
+  {
+    "timestamp": "2025-06-30 00:21:26",
+    "CPU Usage (%)": 1.05,
+    "Memory Usage (%)": 23.36,
+    "Disk I/O (MB/s)": 0.03,
+    "Network Traffic (MB/s)": 0.04
+  },
+  {
+    "timestamp": "2025-06-30 00:24:26",
+    "CPU Usage (%)": 62.3,
+    "Memory Usage (%)": 23.26,
+    "Disk I/O (MB/s)": 0.02,
+    "Network Traffic (MB/s)": 0.03
+  },
+  {
+    "timestamp": "2025-06-30 00:27:27",
+    "CPU Usage (%)": 4.93,
+    "Memory Usage (%)": 23.09,
+    "Disk I/O (MB/s)": 0.04,
+    "Network Traffic (MB/s)": 2.36
+  },
+  {
+    "timestamp": "2025-06-30 00:30:27",
+    "CPU Usage (%)": 4.93,
+    "Memory Usage (%)": 21.84,
+    "Disk I/O (MB/s)": 0.01,
+    "Network Traffic (MB/s)": 2.36
+  },
+  {
+    "timestamp": "2025-06-30 00:33:28",
+    "CPU Usage (%)": 20.56,
+    "Memory Usage (%)": 20.62,
+    "Disk I/O (MB/s)": 0.01,
+    "Network Traffic (MB/s)": 4.07
+  },
+  {
+    "timestamp": "2025-06-30 00:36:29",
+    "CPU Usage (%)": 20.56,
+    "Memory Usage (%)": 19.56,
+    "Disk I/O (MB/s)": 0.18,
+    "Network Traffic (MB/s)": 4.07
+  },
+  {
+    "timestamp": "2025-06-30 00:39:29",
+    "CPU Usage (%)": 33.74,
+    "Memory Usage (%)": 19.28,
+    "Disk I/O (MB/s)": 0.18,
+    "Network Traffic (MB/s)": 2.16
+  },
+  {
+    "timestamp": "2025-06-30 00:42:30",
+    "CPU Usage (%)": 37.04,
+    "Memory Usage (%)": 19.39,
+    "Disk I/O (MB/s)": 0.21,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 00:45:30",
+    "CPU Usage (%)": 37.04,
+    "Memory Usage (%)": 19.65,
+    "Disk I/O (MB/s)": 0.2,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 00:48:31",
+    "CPU Usage (%)": 0.54,
+    "Memory Usage (%)": 19.99,
+    "Disk I/O (MB/s)": 0.09,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 00:51:32",
+    "CPU Usage (%)": 0.54,
+    "Memory Usage (%)": 19.81,
+    "Disk I/O (MB/s)": 0.09,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 00:54:32",
+    "CPU Usage (%)": 20.57,
+    "Memory Usage (%)": 19.46,
+    "Disk I/O (MB/s)": 0.09,
+    "Network Traffic (MB/s)": 3.92
+  },
+  {
+    "timestamp": "2025-06-30 00:57:33",
+    "CPU Usage (%)": 20.72,
+    "Memory Usage (%)": 19.37,
+    "Disk I/O (MB/s)": 0.09,
+    "Network Traffic (MB/s)": 4.65
+  },
+  {
+    "timestamp": "2025-06-30 01:00:33",
+    "CPU Usage (%)": 20.72,
+    "Memory Usage (%)": 19.3,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 4.65
+  },
+  {
+    "timestamp": "2025-06-30 01:03:34",
+    "CPU Usage (%)": 12.47,
+    "Memory Usage (%)": 19.28,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:06:35",
+    "CPU Usage (%)": 12.47,
+    "Memory Usage (%)": 19.29,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:09:35",
+    "CPU Usage (%)": 8.6,
+    "Memory Usage (%)": 19.29,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:12:36",
+    "CPU Usage (%)": 20.54,
+    "Memory Usage (%)": 19.28,
+    "Disk I/O (MB/s)": 0.07,
+    "Network Traffic (MB/s)": 1.09
+  },
+  {
+    "timestamp": "2025-06-30 01:15:36",
+    "CPU Usage (%)": 20.54,
+    "Memory Usage (%)": 19.84,
+    "Disk I/O (MB/s)": 0.07,
+    "Network Traffic (MB/s)": 1.09
+  },
+  {
+    "timestamp": "2025-06-30 01:18:37",
+    "CPU Usage (%)": 0.5,
+    "Memory Usage (%)": 20.05,
+    "Disk I/O (MB/s)": 0.07,
+    "Network Traffic (MB/s)": 0.03
+  },
+  {
+    "timestamp": "2025-06-30 01:21:38",
+    "CPU Usage (%)": 0.5,
+    "Memory Usage (%)": 20.04,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.03
+  },
+  {
+    "timestamp": "2025-06-30 01:24:39",
+    "CPU Usage (%)": 15.87,
+    "Memory Usage (%)": 19.43,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 1.45
+  },
+  {
+    "timestamp": "2025-06-30 01:27:39",
+    "CPU Usage (%)": 24.79,
+    "Memory Usage (%)": 19.24,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 2.86
+  },
+  {
+    "timestamp": "2025-06-30 01:30:40",
+    "CPU Usage (%)": 24.79,
+    "Memory Usage (%)": 19.26,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 2.86
+  },
+  {
+    "timestamp": "2025-06-30 01:33:41",
+    "CPU Usage (%)": 0.47,
+    "Memory Usage (%)": 19.26,
+    "Disk I/O (MB/s)": 0.05,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:36:42",
+    "CPU Usage (%)": 0.47,
+    "Memory Usage (%)": 19.25,
+    "Disk I/O (MB/s)": 0.05,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:39:43",
+    "CPU Usage (%)": 10.53,
+    "Memory Usage (%)": 19.23,
+    "Disk I/O (MB/s)": 0.05,
+    "Network Traffic (MB/s)": 1.09
+  },
+  {
+    "timestamp": "2025-06-30 01:42:45",
+    "CPU Usage (%)": 0.47,
+    "Memory Usage (%)": 19.24,
+    "Disk I/O (MB/s)": 0.01,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:45:46",
+    "CPU Usage (%)": 0.47,
+    "Memory Usage (%)": 19.24,
+    "Disk I/O (MB/s)": 0.01,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:48:47",
+    "CPU Usage (%)": 10.42,
+    "Memory Usage (%)": 19.21,
+    "Disk I/O (MB/s)": 0.01,
+    "Network Traffic (MB/s)": 1.09
+  },
+  {
+    "timestamp": "2025-06-30 01:51:47",
+    "CPU Usage (%)": 10.42,
+    "Memory Usage (%)": 19.25,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 1.09
+  },
+  {
+    "timestamp": "2025-06-30 01:54:48",
+    "CPU Usage (%)": 0.5,
+    "Memory Usage (%)": 19.32,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 01:57:49",
+    "CPU Usage (%)": 0.5,
+    "Memory Usage (%)": 19.32,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 02:00:49",
+    "CPU Usage (%)": 0.5,
+    "Memory Usage (%)": 19.32,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.02
+  },
+  {
+    "timestamp": "2025-06-30 02:03:51",
+    "CPU Usage (%)": 0.47,
+    "Memory Usage (%)": 19.32,
+    "Disk I/O (MB/s)": 0,
+    "Network Traffic (MB/s)": 0.02
+  }
+]
